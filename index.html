@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aarush Tiwari - AI & ML Engineer</title>
+    <meta name="description"
+        content="Aarush Tiwari — B.Tech Computer Science & Engineering (AI & ML) student. Portfolio showcasing projects, skills, and aspirations in AI, machine learning, and software development.">
+    <meta property="og:title" content="Aarush Tiwari — AI & ML Engineer">
+    <meta property="og:description"
+        content="B.Tech CS (AI & ML) student passionate about building real-world tech products.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0a1628">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="is-loading">
+
+    <!-- ─── Noise Grain Overlay ────────────────────────────────────────── -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- ─── Preloader ─────────────────────────────────────────────────── -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-inner">
+            <span class="preloader-letter">A</span>
+            <span class="preloader-letter">T</span>
+        </div>
+        <div class="preloader-bar">
+            <div class="preloader-bar-fill"></div>
+        </div>
+    </div>
+
+    <!-- ─── Scroll Progress Bar ───────────────────────────────────────── -->
+    <div id="scrollProgress" class="scroll-progress"></div>
+
+    <!-- ─── Navbar ────────────────────────────────────────────────────── -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            Aarush Tiwari
+            <span class="status-badge">
+                <span class="status-dot"></span>
+                Available
+            </span>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#goals" class="nav-link">Goals</a>
+        </div>
+        <div class="nav-right">
+            <div class="nav-socials">
+                <a href="mailto:your.email@example.com" class="social-link" aria-label="Email">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M3 4h14a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V5a1 1 0 011-1z"
+                            stroke="currentColor" stroke-width="2" />
+                        <path d="M18 5l-8 6-8-6" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                </a>
+                <a href="https://github.com/yourusername" class="social-link" aria-label="GitHub">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path
+                            d="M10 0C4.477 0 0 4.477 0 10c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0110 4.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C17.137 18.163 20 14.418 20 10c0-5.523-4.477-10-10-10z" />
+                    </svg>
+                </a>
+                <a href="https://linkedin.com/in/yourusername" class="social-link" aria-label="LinkedIn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path
+                            d="M16.667 0H3.333C1.492 0 0 1.492 0 3.333v13.334C0 18.508 1.492 20 3.333 20h13.334C18.508 20 20 18.508 20 16.667V3.333C20 1.492 18.508 0 16.667 0zM6.667 16.667H3.333V7.5h3.334v9.167zM5 6.25c-1.058 0-1.917-.858-1.917-1.917S3.942 2.417 5 2.417s1.917.858 1.917 1.916S6.058 6.25 5 6.25zm11.667 10.417h-3.334v-4.584c0-1.092-.021-2.5-1.525-2.5-1.525 0-1.758 1.192-1.758 2.425v4.659H6.667V7.5h3.191v1.25h.042c.442-.842 1.525-1.733 3.142-1.733 3.358 0 3.975 2.208 3.975 5.083v4.567z" />
+                    </svg>
+                </a>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ─── Hero Section ──────────────────────────────────────────────── -->
+    <section id="home" class="hero-section">
+        <canvas id="dotCanvas"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title" id="heroTitle">
+                <span id="typewriter"></span><span id="typeCursor" class="type-cursor">|</span>
+            </h1>
+            <p class="hero-description">
+                B.Tech Computer Science & Engineering (AI & ML) First-Year Undergraduate Student from India.
+                Motivated learner specializing in Artificial Intelligence & Machine Learning, with a strong
+                interest in software development, problem solving, and building real-world projects.
+            </p>
+            <button class="cta-button" id="ctaButton">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M3 4h14a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V5a1 1 0 011-1z" stroke="currentColor"
+                        stroke-width="2" />
+                    <path d="M18 5l-8 6-8-6" stroke="currentColor" stroke-width="2" />
+                </svg>
+                <span>Say hi!</span>
+            </button>
+        </div>
+    </section>
+
+
+    <!-- ─── About Section ─────────────────────────────────────────────── -->
+    <section id="about" class="content-section">
+        <div class="container">
+            <h2 class="section-title" data-text-reveal>About Me</h2>
+            <div class="about-grid">
+                <div class="about-card tilt-card" data-reveal data-delay="0">
+                    <h3>🚀 Professional Summary</h3>
+                    <p>Actively learning core computer science fundamentals through hands-on practice and structured
+                        courses like CS50. Comfortable experimenting with new tools, integrating AI into workflows, and
+                        independently figuring out solutions. Passionate about continuous learning and creating
+                        meaningful tech projects.</p>
+                </div>
+                <div class="about-card tilt-card" data-reveal data-delay="1">
+                    <h3>🎓 Education</h3>
+                    <p><strong>Bachelor of Technology – Computer Science & Engineering (AI & ML)</strong></p>
+                    <p>Currently in First Year</p>
+                    <ul>
+                        <li>Discrete Mathematics</li>
+                        <li>Engineering Visualization & Product Realization (EVPR)</li>
+                        <li>Programming Fundamentals</li>
+                    </ul>
+                </div>
+                <div class="about-card tilt-card" data-reveal data-delay="2">
+                    <h3>📚 Currently Learning</h3>
+                    <ul>
+                        <li>CS50 Python (Harvard)</li>
+                        <li>Data Structures & Algorithms (planned)</li>
+                        <li>Machine Learning fundamentals (planned)</li>
+                        <li>Full-stack basics</li>
+                    </ul>
+                </div>
+                <div class="about-card tilt-card" data-reveal data-delay="3">
+                    <h3>🌱 Strengths</h3>
+                    <ul>
+                        <li>Strong self-learning mindset</li>
+                        <li>Comfortable experimenting with new tech</li>
+                        <li>Good logical thinking</li>
+                        <li>Persistent problem solver</li>
+                        <li>Not afraid of failing — learns by building</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ─── Skills Section ────────────────────────────────────────────── -->
+    <section id="experience" class="content-section dark-section">
+        <div class="container">
+            <h2 class="section-title" data-text-reveal>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-reveal data-delay="0">
+                    <h3>Programming & Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python (CS50P – in progress)</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML / CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-reveal data-delay="1">
+                    <h3>Tools & Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Google Sheets + Apps Script</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">AI-assisted development</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-reveal data-delay="2">
+                    <h3>Core CS Concepts</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Loops, Functions, Libraries</span>
+                        <span class="skill-tag">Logical problem solving</span>
+                        <span class="skill-tag">Debugging & optimization</span>
+                        <span class="skill-tag">Basic DSA concepts</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ─── Projects Section ──────────────────────────────────────────── -->
+    <section id="projects" class="content-section">
+        <div class="container">
+            <h2 class="section-title" data-text-reveal>Projects & Practical Work</h2>
+            <div class="projects-grid">
+                <div class="project-card tilt-card gradient-border" data-reveal data-delay="0">
+                    <div class="project-number" data-count="1">00</div>
+                    <h3>Inventory Management System</h3>
+                    <p>Built using Google Sheets + JavaScript + Apps Script to manage stock, automate checks, and handle
+                        frontend interactions.</p>
+                    <div class="project-tags">
+                        <span>JavaScript</span>
+                        <span>Apps Script</span>
+                        <span>Automation</span>
+                    </div>
+                </div>
+                <div class="project-card tilt-card gradient-border" data-reveal data-delay="1">
+                    <div class="project-number" data-count="2">00</div>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>Frontend project with custom animations and JavaScript logic, featuring interactive dot-based
+                        character with mouse repel effect.</p>
+                    <div class="project-tags">
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                        <span>Canvas API</span>
+                    </div>
+                </div>
+                <div class="project-card tilt-card gradient-border" data-reveal data-delay="2">
+                    <div class="project-number" data-count="3">00</div>
+                    <h3>More Projects Coming Soon</h3>
+                    <p>Self-built projects planned from scratch, focusing on practical applications and real-world
+                        problem solving.</p>
+                    <div class="project-tags">
+                        <span>In Development</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ─── Goals Section (Timeline) ──────────────────────────────────── -->
+    <section id="goals" class="content-section dark-section">
+        <div class="container">
+            <h2 class="section-title" data-text-reveal>🎯 Career Roadmap</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-reveal data-delay="0">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-label">Now</span>
+                        <h3>Building Foundations</h3>
+                        <p>Completing CS50 Python, mastering JavaScript, HTML/CSS, and building hands-on projects to
+                            solidify core fundamentals.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal data-delay="1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-label">6 Months</span>
+                        <h3>DSA & Problem Solving</h3>
+                        <p>Deep-dive into Data Structures & Algorithms. Start competitive programming and build
+                            algorithmic thinking.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal data-delay="2">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-label">1 Year</span>
+                        <h3>Machine Learning & Full-Stack</h3>
+                        <p>Begin ML fundamentals, learn frameworks like TensorFlow/PyTorch, and build full-stack
+                            applications with databases and APIs.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal data-delay="3">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-label">Long Term</span>
+                        <h3>AI Engineer & Impactful Products</h3>
+                        <p>Become a skilled Software Engineer / AI Engineer with strong foundations, working on
+                            impactful real-world tech products at top companies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── Footer ────────────────────────────────────────────────────── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="footer-logo">AT</span>
+                    <p>Building the future,<br>one project at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#experience">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#goals">Goals</a>
+                </div>
+                <div class="footer-connect">
+                    <h4>Connect</h4>
+                    <div class="footer-socials">
+                        <a href="mailto:your.email@example.com" aria-label="Email">
+                            <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                                <path d="M3 4h14a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V5a1 1 0 011-1z"
+                                    stroke="currentColor" stroke-width="2" />
+                                <path d="M18 5l-8 6-8-6" stroke="currentColor" stroke-width="2" />
+                            </svg>
+                        </a>
+                        <a href="https://github.com/yourusername" aria-label="GitHub">
+                            <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor">
+                                <path
+                                    d="M10 0C4.477 0 0 4.477 0 10c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0110 4.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C17.137 18.163 20 14.418 20 10c0-5.523-4.477-10-10-10z" />
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/yourusername" aria-label="LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor">
+                                <path
+                                    d="M16.667 0H3.333C1.492 0 0 1.492 0 3.333v13.334C0 18.508 1.492 20 3.333 20h13.334C18.508 20 20 18.508 20 16.667V3.333C20 1.492 18.508 0 16.667 0zM6.667 16.667H3.333V7.5h3.334v9.167zM5 6.25c-1.058 0-1.917-.858-1.917-1.917S3.942 2.417 5 2.417s1.917.858 1.917 1.916S6.058 6.25 5 6.25zm11.667 10.417h-3.334v-4.584c0-1.092-.021-2.5-1.525-2.5-1.525 0-1.758 1.192-1.758 2.425v4.659H6.667V7.5h3.191v1.25h.042c.442-.842 1.525-1.733 3.142-1.733 3.358 0 3.975 2.208 3.975 5.083v4.567z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aarush Tiwari. Built with ❤️ using vanilla HTML, CSS & JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ─── Back to Top ───────────────────────────────────────────────── -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 16V4M4 10l6-6 6 6" />
+        </svg>
+    </button>
+
+    <!-- ─── Command Palette (K-Bar) ─────────────────────────────────── -->
+    <div id="cmdPalette" class="cmd-palette-overlay">
+        <div class="cmd-palette">
+            <div class="cmd-header">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" id="cmdInput" placeholder="Type a command or search..." autocomplete="off">
+                <kbd>ESC</kbd>
+            </div>
+            <div class="cmd-list" id="cmdList">
+                <div class="cmd-category">Navigation</div>
+                <button class="cmd-item" data-action="nav" data-target="home">
+                    <span>Home</span> <kbd>G H</kbd>
+                </button>
+                <button class="cmd-item" data-action="nav" data-target="projects">
+                    <span>Projects</span> <kbd>G P</kbd>
+                </button>
+                <button class="cmd-item" data-action="nav" data-target="about">
+                    <span>About</span> <kbd>G A</kbd>
+                </button>
+                <div class="cmd-category">Settings</div>
+                <button class="cmd-item" data-action="theme">
+                    <span>Toggle Light/Dark Mode</span> <kbd>T</kbd>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ─── Liquid Gooey Filter ────────────────────────────────────────── -->
+    <svg style="visibility: hidden; position: absolute;" width="0" height="0">
+        <defs>
+            <filter id="liquid">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7"
+                    result="liquid" />
+                <feComposite in="SourceGraphic" in2="liquid" operator="atop" />
+            </filter>
+        </defs>
+    </svg>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
